@@ -108,7 +108,7 @@ function Discover({ open }: { open: (u: string) => void }) {
 }
 
 function ColBody({ c, mine }: { c: Collection; mine: boolean }) {
-  const { removeItem, pick } = useS()
+  const { removeItem } = useS()
   return (
     <div className="grid grid-cols-3 md:grid-cols-6 gap-2 mt-3">
       {c.items.map(i => (
@@ -118,7 +118,7 @@ function ColBody({ c, mine }: { c: Collection; mine: boolean }) {
           {mine && <button aria-label="Remove" className="absolute top-1 right-1 bg-white p-0.5" onClick={() => removeItem(c.id, i)}><X size={12} /></button>}
         </div>
       ))}
-      {c.items.length === 0 && <p className="col-span-full text-sm text-neutral-500">Empty. Add products from Home.{pick && null}</p>}
+      {c.items.length === 0 && <p className="col-span-full text-sm text-neutral-500">Empty. Add products from Home.</p>}
     </div>
   )
 }
