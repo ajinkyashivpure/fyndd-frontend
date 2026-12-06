@@ -226,7 +226,7 @@ function Auth() {
       <div className="bg-black text-white flex flex-col justify-center p-12"><div className="text-6xl font-black">Fyndd<span className="text-red-600">.</span></div><p className="mt-4 text-neutral-300">Shop in collections. Share with friends. Keep secrets secret.</p></div>
       <div className="flex items-center justify-center p-8"><div className="w-full max-w-sm space-y-3">
         <h1 className="text-xl font-bold">{reg ? 'Create your account' : 'Welcome back'}</h1>
-        {!reg && <p className="text-xs text-neutral-500">Demo login: admin@fyndd.com / fynddadmin</p>}
+        {!reg && <p className="text-xs text-neutral-500"></p>}
         {reg && <><input className={input} placeholder="Username (unique)" value={f.username} onChange={set('username')} /><input className={input} placeholder="Display name" value={f.name} onChange={set('name')} /></>}
         <input className={input} placeholder="Email" value={f.email} onChange={set('email')} />
         <input className={input} type="password" placeholder="Password (6+ chars)" value={f.pw} onChange={set('pw')} />
