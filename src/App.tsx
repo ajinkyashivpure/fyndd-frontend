@@ -223,7 +223,7 @@ function Auth() {
   const set = (k: string) => (e: React.ChangeEvent<HTMLInputElement>) => setF({ ...f, [k]: e.target.value })
   return (
     <div className="min-h-screen grid md:grid-cols-2">
-      <div className="bg-black text-white flex flex-col justify-center p-12"><div className="text-6xl font-black">Fyndd<span className="text-red-600">.</span></div><p className="mt-4 text-neutral-300">Shop in collections. Share with friends. Keep secrets secret.</p></div>
+      <div className="bg-black text-white flex flex-col justify-center p-12"><div className="text-6xl font-black">Fyndd<span className="text-red-600">.</span></div><p className="mt-4 text-neutral-300">Shop in collections. Share with friends.</p></div>
       <div className="flex items-center justify-center p-8"><div className="w-full max-w-sm space-y-3">
         <h1 className="text-xl font-bold">{reg ? 'Create your account' : 'Welcome back'}</h1>
         {!reg && <p className="text-xs text-neutral-500"></p>}
